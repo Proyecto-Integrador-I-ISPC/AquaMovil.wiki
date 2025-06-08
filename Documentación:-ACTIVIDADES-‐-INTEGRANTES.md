@@ -13,9 +13,9 @@ Proyecto: Sistema de gestión de servicios de lavado de autos a domicilio Integr
 |**RESPONSABILIDADES Y TAREAS** ||
 | - | :- |
 |Nombre del Estudiante|Tareas Realizadas|
-|González, Emilse|Diseño parte del modelo base de datos Desarrollo parte del código en Python Documentación base de datos Documentación del código |
-|Luppi, Astrid|Diseño parte del modelo base de datos Desarrollo parte del código en Python Documentación base de datos Documentación código |
-|Picone, Abigail|<p>Diseño parte del modelo base de datos Desarrollo parte del código en Python Correcciones</p><p>Scrum master </p>|
-|Pirles, Irina|Diseño parte del modelo base de datos Desarrollo parte del código en Python Correcciones|
-|Pucheta, Mauricio|Diseño parte del modelo base de datos Diseño y desarrollo de parte del código Correcciones|
-|Villanueva Cassini, Vanessa Marcela|Diseño parte del modelo base de datos Desarrollo parte del código en Python Correcciones|
+|González, Emilse|Diseño parte del modelo base de datos <p>Documentación base de datos</p><p>Documentación del código</p> |
+|Luppi, Astrid|Diseño parte del modelo base de datos <p>Desarrollo parte del código en Python</p><p>Documentación base de datos</p><p>Documentación código</p> |
+|Picone, Abigail|<p>Diseño parte del modelo base de datos</p> <p>Desarrollo parte del código en Python</p><p>Correcciones</p><p>Scrum master </p>|
+|Pirles, Irina|Diseño parte del modelo base de datos<p>Desarrollo parte del código en Python</p><p>Correcciones</p>|
+|Pucheta, Mauricio|Diseño parte del modelo base de datos <p>Diseño y desarrollo de parte del código</p> <p>Correcciones</p>|
+|Villanueva Cassini, Vanessa Marcela|Diseño parte del modelo base de datos <p>Desarrollo parte del código en Python</p> <p>Correcciones</p>|
